@@ -17,7 +17,7 @@ Optional:
 1. Clone the repo and open the project folder:
 
 ```bash
-git clone https://github.com/<your-username>/harnesslab.git
+git clone https://github.com/RamYadlapalli/harnesslab.git
 cd harnesslab
 ```
 
